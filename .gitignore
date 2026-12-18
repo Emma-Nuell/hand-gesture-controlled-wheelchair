@@ -1,0 +1,60 @@
+# Academic reports, drafts, and local report-writing tools
+/*.docx
+/project_details.md
+/writings/
+/report-writer/
+/align_reports.py
+/dynamic_align.py
+/DIst0rted_Report_writing_guideline.md
+/SKILL_anti-ai-academic-writing.md
+
+# Unfinished hardware notes and empty project scaffolds
+/circuit_connections.md
+/circuit/circuit.kicad_pcb
+/circuit/circuit.kicad_pro
+/circuit/circuit.kicad_sch
+/firmware/
+
+# Early sensor and gesture experiments
+/sketches/ahrs/
+/sketches/gesture-detection/
+/sketches/temp-reading/
+/sketches/reading-mpu-raw.ino
+
+# Publish the photos selected for the README
+/images/*
+!/images/1781750590888.jpg
+!/images/1781750590906.jpg
+!/images/1781750591040.jpg
+
+# KiCad local settings, caches, locks, and backups
+*.kicad_prl
+fp-info-cache
+~*.lck
+*-backups/
+
+# Local tools, editor state, and build output
+/.antigravitycli/
+/.playwright-mcp/
+/.agents/
+/.codex/
+/.aws/
+.vscode/
+.idea/
+.pio/
+__pycache__/
+*.pyc
+*.elf
+*.hex
+*.bin
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
