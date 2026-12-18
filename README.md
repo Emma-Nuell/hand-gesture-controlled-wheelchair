@@ -7,6 +7,10 @@ A final-year mechatronics engineering project that uses a wireless glove to stee
   <img src="images/1781750590906.jpg" alt="Front view of the wheelchair prototype showing both front swivel casters" width="270">
 </p>
 
+## Final-year report
+
+The report documents the chassis design, fabrication, and prototype tests. It describes ESP-NOW communication and pivot turns. The firmware in this repository uses a DX-BT24 Bluetooth module and turns in arcs. [Read the public copy of the final-year report (PDF)](docs/final-year-report.pdf)
+
 ## How it works
 
 1. An Arduino Nano on the glove reads the MPU6050 accelerometer. The sketch smooths the tilt readings and uses the initial flat-hand position as its reference.
